@@ -72,6 +72,14 @@ Functies
 **Oefening**:
 - Definieer een functie `tussen` zodanig dat `tussen x y z` evalueert tot `true` als en slechts als `y` tussen `x` en `z` ligt.
 
+Recursieve functies
+----
+
+**Opdracht**:
+- Tik `let rec macht x n = if n = 0 then 1 else x * macht x (n - 1)` in.
+- Tik dan `macht 2 3` in.
+- OCaml antwoordt met `- : int = 8`. Je kan een functie toepassen in haar eigen lichaam, op voorwaarde dat je de `let rec`-opdracht gebruikt in plaats van de `let`-opdracht. Zo'n functie noemen we een *recursieve functie*.
+
 Samengestelde waarden
 ----
 
