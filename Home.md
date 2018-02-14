@@ -106,6 +106,16 @@ Recursieve functies
 - Tik dan `macht 2 3` in.
 - OCaml antwoordt met `- : int = 8`. Je kan een functie toepassen in haar eigen lichaam, op voorwaarde dat je de `let rec`-opdracht gebruikt in plaats van de `let`-opdracht. Zo'n functie noemen we een *recursieve functie*.
 
+**Opdracht**:
+- Tik `let sterren_0 = ""` in.
+- OCaml antwoordt met `sterren_0 : string = ""`.
+- Tik `let sterren_1 = "*" ^ sterren_0` in.
+- OCaml antwoordt met `sterren_1 : string = "*"`.
+- Tik `let sterren_2 = "*" ^ sterren_1` in.
+- OCaml antwoordt met `sterren_2 : string = "**"`.
+- Tik `let sterren_3 = "*" ^ sterren_2` in.
+- OCaml antwoordt met `sterren_3 : string = "***"`.
+
 **Oefening**:
 - Definieer de functie `sterren` zodanig dat `sterren 3` evalueert tot `"***"` en `sterren 5` evalueert tot `"*****"`.
 
@@ -119,6 +129,16 @@ Samengestelde waarden
 **Opdracht**:
 - Tik `10::20::30::40::[]` in.
 - OCaml antwoordt met `- : int list = [10; 20; 30; 40]`. De uitdrukking `e::l` betekent: de lijst bestaande uit het element `e` gevolgd door de lijst `l`. Het eerste element van een (niet-lege) lijst noemen we het *hoofd* en de elementen ná het eerste element de *staart*. De uitdrukking `e::l` betekent dus: de lijst met hoofd `e` en staart `l`.
+
+**Opdracht**:
+- Tik `let aftelling_0 = [0]` in.
+- OCaml antwoordt met `aftelling_0 : int list = [0]`.
+- Tik `let aftelling_1 = 1::aftelling_0` in.
+- OCaml antwoordt met `aftelling_1 : int list = [1; 0]`.
+- Tik `let aftelling_2 = 2::aftelling_1` in.
+- OCaml antwoordt met `aftelling_2 : int list = [2; 1; 0]`.
+- Tik `let aftelling_3 = 3::aftelling_2` in.
+- OCaml antwoordt met `aftelling_3 : int list = [3; 2; 1; 0]`.
 
 **Oefening**:
 - Definieer een functie `aftelling` zodanig dat `aftelling 2` evalueert tot `[2; 1; 0]` en `aftelling 4` evalueert tot `[4; 3; 2; 1; 0]`.
