@@ -114,6 +114,20 @@ Recursieve functies
 - Tik dan `macht 2 3` in.
 - OCaml antwoordt met `- : int = 8`. Je kan een functie toepassen in haar eigen lichaam, op voorwaarde dat je de `let rec`-opdracht gebruikt in plaats van de `let`-opdracht. Zo'n functie noemen we een *recursieve functie*.
 
+Je kan de evaluatie van deze functie begrijpen als volgt:
+```
+macht 2 3
+= if 3 = 0 then 1 else 2 * macht 2 (3 - 1)                       (definitie van macht)
+= 2 * macht 2 2                                                  (vereenvoudiging)
+= 2 * (if 2 = 0 then 1 else 2 * macht 2 (2 - 1))                 (definitie van macht)
+= 2 * (2 * macht 2 1)                                            (vereenvoudiging)
+= 2 * (2 * (if 1 = 0 then 1 else 2 * macht 2 (1 - 1)))           (definitie van macht)
+= 2 * (2 * (2 * macht 2 0))                                      (vereenvoudiging)
+= 2 * (2 * (2 * (if 0 = 0 then 1 else 2 * macht 2 (0 - 1))))     (definitie van macht)
+= 2 * (2 * (2 * 1))                                              (vereenvoudiging)
+= 8                                                              (vereenvoudiging)
+```
+
 **Opdracht**:
 - Tik `let sterren_0 = ""` in.
 - OCaml antwoordt met `sterren_0 : string = ""`.
@@ -156,7 +170,7 @@ Samengestelde waarden
 - Tik dan `leeg []` in.
 - OCaml antwoordt met `- : bool = true`.
 - Tik dan `leeg [10]` in.
-- OCaml antwoordt met `- : bool = false`. Je kan een `match`-uitdrukking gebruiken om verschillende berekeningen te doen afhankelijk van de vorm van een lijst.
+- OCaml antwoordt met `- : bool = false`. Je kan een `match`-uitdrukking gebruiken om verschillende berekeningen te doen afhankelijk van de vorm van een lijst. Meer bepaald: de uitdrukking `match xs with [] -> U1 | hoofd::staart -> U2` evalueert tot de waarde van `U1` als `xs` een lege lijst is, en tot de waarde van `U2`, waarbij `hoofd` gebonden wordt aan het hoofd (eerste element) van `xs` en `staart` aan de staart van `xs` (de lijst die je krijgt door het eerste element van `xs` weg te laten), als `xs` niet leeg is.
 
 **Opdracht**:
 - Tik `let som_eerste_twee xs = match xs with eerste::tweede::_ -> eerste + tweede` in.
@@ -164,6 +178,20 @@ Samengestelde waarden
 - OCaml antwoordt met `- : int = 30`.
 - Tik dan `som_eerste_twee [10]` in.
 - OCaml antwoordt met `Exception: Match_failure`. Als je in een `match`-uitdrukking niet alle gevallen behandelt, krijg je een waarschuwing. Als je dan de uitdrukking evalueert voor een geval dat niet behandeld wordt, krijg je een *uitzondering* (*exception* in het Engels).
+
+**Opdracht**:
+- Tik `let hoofd_van xs = match xs with hoofd::staart -> hoofd` in.
+- Tik dan `hoofd_van [1;2;3]` in.
+- OCaml antwoordt met `- : int = 1`.
+- Tik dan `hoofd_van [10;20]` in.
+- OCaml antwoordt met `- : int = 10`.
+
+**Opdracht**:
+- Tik `let staart_van xs = match xs with hoofd::staart -> staart` in.
+- Tik dan `staart_van [1;2;3]` in.
+- OCaml antwoordt met `- : int list = [2;3]`.
+- Tik dan `staart_van [10;20]` in.
+- OCaml antwoordt met `- : int list = [20]`.
 
 **Oefening**:
 - Definieer een functie `lengte` zodanig dat `lengte [true; false]` evalueert tot `2` en `lengte ["Hallo"]` evalueert tot `1` en `lengte [1.0; 2.0; 3.0]` evalueert tot `3`.
