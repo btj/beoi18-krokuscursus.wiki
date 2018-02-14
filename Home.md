@@ -271,7 +271,7 @@ Arrays
 - OCaml antwoordt met `- : int = 4`.
 
 **Oefening**:
-- Definieer de functie `positie_van`, die, gegeven een getal en een gesorteerde array, de positie van dit getal in de array teruggeeft, ofwel de positie waar dit getal ingevoegd mag worden zodat de array gesorteerd blijft. Bijvoorbeeld: `positie_van 4 [| 3; 4; 5 |]` evalueert tot `1`, en `positie_van [| 2; 4; 6 |] 5` evalueert tot `2`. Definieer de functie zó dat ze slechts een aantal opzoekingen doet van elementen in de array dat logaritmisch is in de lengte van de array. Dus: in een array van lengte 32 mag je slechts 5 opzoekingen doen.
+- Definieer de functie `positie_van`, die, gegeven een getal en een gesorteerde array, de positie van dit getal in de array teruggeeft, ofwel de positie waar dit getal ingevoegd mag worden zodat de array gesorteerd blijft. Bijvoorbeeld: `positie_van 4 [| 3; 4; 5 |]` evalueert tot `1`, en `positie_van 5 [| 2; 4; 6 |]` evalueert tot `2`. Definieer de functie zó dat ze slechts een aantal opzoekingen doet van elementen in de array dat logaritmisch is in de lengte van de array. Dus: in een array van lengte 32 mag je slechts 5 opzoekingen doen.
 
 Wijzigen van array-elementen
 ----
