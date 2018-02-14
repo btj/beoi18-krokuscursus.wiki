@@ -248,10 +248,10 @@ Associatielijsten
 ----
 
 **Oefening**:
-- Definieer een functie `zoek_op`, zodanig dat `zoek_op "Jan" [("Piet", 14), ("Jan", 16)]` evalueert tot `16`.
+- Definieer een functie `zoek_op`, zodanig dat `zoek_op "Jan" [("Piet", 14); ("Jan", 16)]` evalueert tot `16`.
 
 **Oefening**:
-- Definieer een functie `verwijder_associatie`, zodanig dat `verwijder_associatie "Jan" [("Piet", 14), ("Jan", 16)]` evalueert tot `[("Piet", 14)]`.
+- Definieer een functie `verwijder_associatie`, zodanig dat `verwijder_associatie "Jan" [("Piet", 14); ("Jan", 16)]` evalueert tot `[("Piet", 14)]`.
 
 Arrays
 ----
