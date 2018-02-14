@@ -80,6 +80,9 @@ Recursieve functies
 - Tik dan `macht 2 3` in.
 - OCaml antwoordt met `- : int = 8`. Je kan een functie toepassen in haar eigen lichaam, op voorwaarde dat je de `let rec`-opdracht gebruikt in plaats van de `let`-opdracht. Zo'n functie noemen we een *recursieve functie*.
 
+**Oefening**:
+- Definieer de functie `sterren` zodanig dat `sterren 3` evalueert tot `"***"` en `sterren 5` evalueert tot `"*****"`.
+
 Samengestelde waarden
 ----
 
