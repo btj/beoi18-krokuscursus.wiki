@@ -112,4 +112,7 @@ Samengestelde waarden
 - OCaml antwoordt met `Exception: Match_failure`. Als je in een `match`-uitdrukking niet alle gevallen behandelt, krijg je een waarschuwing. Als je dan de uitdrukking evalueert voor een geval dat niet behandeld wordt, krijg je een *uitzondering* (*exception* in het Engels).
 
 **Oefening**:
-- Definieer een functie `lengte` zodanig dat `lengte [true; false
+- Definieer een functie `lengte` zodanig dat `lengte [true; false]` evalueert tot `2` en `lengte ["Hallo"]` evalueert tot `1` en `lengte [1.0; 2.0; 3.0]` evalueert tot `3`.
+
+**Oefening**:
+- Definieer een functie `som` zodanig dat `som [1; 2; 3]` evalueert tot `6` en `som [7; 3; 11]` evalueert tot `21`.
