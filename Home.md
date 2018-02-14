@@ -176,4 +176,7 @@ Samengestelde waarden
 - Definieer een functie `alles_aan_elkaar` zodanig dat `alles_aan_elkaar [[10; 20]; [30; 40]; [50]]` evalueert tot `[10; 20; 30; 40; 50]`.
 
 **Oefening**:
-- Definieer een functie `sorteer` zodanig dat `sorteer [3; 1; 2]` evalueert tot `[1; 2; 3]`.
+- Definieer een functie `voeg_in` die, gegeven een geheel getal en een gesorteerde lijst van gehele getallen, de gesorteerde lijst berekent die je bekomt als je het element op de juiste plaats invoegt in de gegeven gesorteerde lijst.
+
+**Oefening**:
+- Definieer een functie `sorteer` zodanig dat `sorteer [3; 1; 2]` evalueert tot `[1; 2; 3]`. Hint: gebruik de functie `voeg_in`.
