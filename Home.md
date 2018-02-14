@@ -94,6 +94,9 @@ Samengestelde waarden
 - Tik `10::20::30::40::[]` in.
 - OCaml antwoordt met `- : int list = [10; 20; 30; 40]`. De uitdrukking `e::l` betekent: de lijst bestaande uit het element `e` gevolgd door de lijst `l`. Het eerste element van een (niet-lege) lijst noemen we het *hoofd* en de elementen ná het eerste element de *staart*. De uitdrukking `e::l` betekent dus: de lijst met hoofd `e` en staart `l`.
 
+**Oefening**:
+- Definieer een functie `aftelling` zodanig dat `aftelling 2` evalueert tot `[2; 1; 0]` en `aftelling 4` evalueert tot `[4; 3; 2; 1; 0]`.
+
 **Opdracht**:
 - Tik `let leeg xs = match xs with [] -> true | hoofd::staart -> false` in.
 - Tik dan `leeg []` in.
