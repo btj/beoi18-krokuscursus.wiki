@@ -110,3 +110,6 @@ Samengestelde waarden
 - OCaml antwoordt met `- : int = 30`.
 - Tik dan `som_eerste_twee [10]` in.
 - OCaml antwoordt met `Exception: Match_failure`. Als je in een `match`-uitdrukking niet alle gevallen behandelt, krijg je een waarschuwing. Als je dan de uitdrukking evalueert voor een geval dat niet behandeld wordt, krijg je een *uitzondering* (*exception* in het Engels).
+
+**Oefening**:
+- Definieer een functie `lengte` zodanig dat `lengte [true; false
