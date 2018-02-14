@@ -56,6 +56,12 @@ Functies
 - Tik dan `f 3` in.
 - OCaml antwoordt met `- : int = 4`. De opdracht `let f x = x + 1` definieert de *functie* `f` met *parameter* `x` en *lichaam* `x + 1`. De uitdrukking `f 3` staat voor de *toepassing* van de functie `f` op het *argument* `3`. De waarde van zo'n functietoepassing is de waarde van het lichaam van de functie, waarbij de parameter gebonden wordt aan het opgegeven argument. Dus, de waarde van `f 3` is de waarde van `x + 1` waarbij `x` gebonden wordt aan `3`.
 
+**Oefening**:
+- Definieer een functie `begroeting` zodanig dat `begroeting "Jan"` evalueert tot `"Hallo, Jan!"` en `begroeting "Piet"` evalueert tot `"Hallo, Piet!"`.
+
+**Oefening**:
+- Definieer een functie `positief` zodanig dat `positief 1` en `positief 10` evalueren tot `true` en `positief 0` en `positief (-7)tot `false`.
+
 Samengestelde waarden
 ----
 
