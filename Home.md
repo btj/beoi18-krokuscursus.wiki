@@ -60,7 +60,7 @@ Functies
 - Definieer een functie `begroeting` zodanig dat `begroeting "Jan"` evalueert tot `"Hallo, Jan!"` en `begroeting "Piet"` evalueert tot `"Hallo, Piet!"`.
 
 **Oefening**:
-- Definieer een functie `positief` zodanig dat `positief 1` en `positief 10` evalueren tot `true` en `positief 0` en `positief (-7)tot `false`.
+- Definieer een functie `positief` zodanig dat `positief 1` en `positief 10` evalueren tot `true` en `positief 0` en `positief (-7)` tot `false`.
 
 Samengestelde waarden
 ----
