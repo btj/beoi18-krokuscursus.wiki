@@ -79,6 +79,22 @@ Functies
 - Tik dan `f 100 (f 10 30)` in.
 - OCaml antwoordt met `- : int = 140`. Je moet haakjes gebruiken als je een complexe uitdrukking wilt gebruiken als argument voor een functie-oproep.
 
+**Opdracht**:
+- Tik `let volledige_naam voornaam achternaam = voornaam ^ " " ^ achternaam` in.
+- Tik dan `volledige_naam "Jan" "Janssens"` in.
+- OCaml antwoordt met `"Jan Janssens"`.
+- Tik dan `volledige_naam "Piet" "Pieters"` in.
+- OCaml antwoordt met `"Piet Pieters"`.
+
+**Opdracht**:
+- Tik `let adres naam straat nummer postcode gemeente = naam ^ ", " ^ straat ^ " " ^ nummer ^ ", " ^ postcode ^ " " ^ gemeente` in.
+- Tik dan `let adres2 voornaam achternaam straat nummer postcode gemeente = adres (volledige_naam voornaam achternaam) straat nummer postcode gemeente` in.
+- Tik dan `adres2 "Jan" "Janssens" "Dorpsstraat" "10" "1000" "Brussel"` in.
+- OCaml antwoordt met `"Jan Janssens, Dorpsstraat 10, 1000 Brussel"`.
+
+**Oefening**:
+- Definieer een functie `gemiddelde` zodanig dat `gemiddelde 10 20` evalueert tot `15` en `gemiddelde 3 7` evalueert tot `5`.
+
 **Oefening**:
 - Definieer een functie `tussen` zodanig dat `tussen x y z` evalueert tot `true` als en slechts als `y` tussen `x` en `z` ligt.
 
