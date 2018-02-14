@@ -68,9 +68,17 @@ Functies
 - OCaml antwoordt met `- : int = 10`.
 
 **Opdracht**:
-- Tik `let viervoud y = 4 * y` in.
+- Tik `let viervoud y = dubbel y + dubbel y` in.
 - Tik dan `viervoud 7` in.
-- OCaml antwoordt met `- : int = 28`.
+- OCaml antwoordt met `- : int = 28`. Je kan een functie gebruiken in het lichaam van een andere functie.
+
+**Oefening**:
+- Definieer de functie `citeer`, zodanig dat `citeer "Hallo"` evalueert tot `"'Hallo'"`.
+
+**Opdracht**:
+- Tik `let spreuk x = citeer x ^ ", dat is de vraag."` in.
+- Tik dan `spreuk "Zijn of niet zijn?"` in.
+- OCaml antwoordt met `- : string = "'Zijn of niet zijn?', dat is de vraag."`.
 
 **Opdracht**:
 - Tik `let f x y = x + y` in.
