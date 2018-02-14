@@ -38,4 +38,15 @@ OCaml ondersteunt verschillende soorten *waarden*.
 - Tik `true && false` in.
 - OCaml antwoordt met `- : bool = false`. Het bewerkingsteken `&&` staat voor de logische EN-operatie.
 
-Andere opdrachten zijn: aftrekking `-` en vermenigvuldiging `*` van gehele getallen, optelling `+.`, aftrekking `-.`, en vermenigvuldiging `*.` van kommagetallen, en de logische OF-operatie `||` op Booleaanse waarden. 
+Andere opdrachten zijn: aftrekking `-` en vermenigvuldiging `*` van gehele getallen, optelling `+.`, aftrekking `-.`, en vermenigvuldiging `*.` van kommagetallen, en de logische OF-operatie `||` op Booleaanse waarden.
+
+Samengestelde waarden
+----
+
+**Opdracht**:
+- Tik `[10; 20; 30; 40]` in.
+- OCaml antwoordt met `- : int list = [10; 20; 30; 40]`. Het type `int list` is het type van lijsten van gehele getallen.
+
+**Opdracht**:
+- Tik `10::20::30::40::[]` in.
+- OCaml antwoordt met `- : int list = [10; 20; 30; 40]`. De uitdrukking `e::l` betekent: de lijst bestaande uit het element `e` gevolgd door de lijst `l`. Het eerste element van een (niet-lege) lijst noemen we het *hoofd* en de elementen ná het eerste element de *staart*. De uitdrukking `e::l` betekent dus: de lijst met hoofd `e` en staart `l`.
