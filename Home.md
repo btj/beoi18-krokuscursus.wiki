@@ -1,0 +1,7 @@
+beOI'18-krokuscursus
+=====
+
+In deze cursus gaan we de programmeertaal OCaml gebruiken. (F# is een uitbreiding van OCaml.)
+
+We gaan de online programmeeromgeving (Ocsigen)[http://ocsigen.org/js_of_ocaml/2.8.4/files/toplevel/index.html] gebruiken.
+
