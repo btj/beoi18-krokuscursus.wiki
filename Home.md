@@ -82,3 +82,17 @@ Samengestelde waarden
 **Opdracht**:
 - Tik `10::20::30::40::[]` in.
 - OCaml antwoordt met `- : int list = [10; 20; 30; 40]`. De uitdrukking `e::l` betekent: de lijst bestaande uit het element `e` gevolgd door de lijst `l`. Het eerste element van een (niet-lege) lijst noemen we het *hoofd* en de elementen ná het eerste element de *staart*. De uitdrukking `e::l` betekent dus: de lijst met hoofd `e` en staart `l`.
+
+**Opdracht**:
+- Tik `let leeg xs = match xs with [] -> true | hoofd::staart -> false` in.
+- Tik dan `leeg []` in.
+- OCaml antwoordt met `- : bool = true`.
+- Tik dan `leeg [10]` in.
+- OCaml antwoordt met `- : bool = false`. Je kan een `match`-uitdrukking gebruiken om verschillende berekeningen te doen afhankelijk van de vorm van een lijst.
+
+**Opdracht**:
+- Tik `let som_eerste_twee xs = match xs with eerste::tweede::_ -> eerste + tweede` in.
+- Tik dan `som_eerste_twee [10; 20; 30]` in.
+- OCaml antwoordt met `- : int = 30`.
+- Tik dan `som_eerste_twee [10]` in.
+- OCaml antwoordt met `Exception: Match_failure`. Als je in een `match`-uitdrukking niet alle gevallen behandelt, krijg je een waarschuwing. Als je dan de uitdrukking evalueert voor een geval dat niet behandeld wordt, krijg je een *uitzondering* (*exception* in het Engels).
