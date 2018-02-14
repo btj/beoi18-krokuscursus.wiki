@@ -238,6 +238,11 @@ Tuples
 - Tik `let (naam, leeftijd) = ("Jan", 14)` in.
 - OCaml antwoordt met `naam : string = "Jan"` en `leeftijd : int = 14`.
 
+**Opdracht**:
+- Tik `let eerste paar = let (x, y) = paar in x` in.
+- Tik `eerste (1, 2)` in.
+- OCaml antwoordt met `1`.
+
 **Oefening**:
 - Definieer een functie `splits` zodanig dat `splits [1;2;3;4;5]` evalueert tot `([1;3;5], [2;4])`, en `splits [2;3;4;5;6]` evalueert tot `([2;4;6], [3;5])`.
 
