@@ -196,6 +196,18 @@ Samengestelde waarden
 **Oefening**:
 - Definieer een functie `lengte` zodanig dat `lengte [true; false]` evalueert tot `2` en `lengte ["Hallo"]` evalueert tot `1` en `lengte [1.0; 2.0; 3.0]` evalueert tot `3`.
 
+Merk op:
+```
+lengte ["a"; "b"; "c"]
+= lengte ("a"::"b"::"c"::[])
+= lengte ("a"::("b"::("c"::[])))
+= 1 + lengte ("b"::("c"::[]))
+= 1 + (1 + lengte ("c"::[]))
+= 1 + (1 + (1 + lengte []))
+= 1 + (1 + (1 + 0))
+= 3
+``` 
+
 **Oefening**:
 - Definieer een functie `som` zodanig dat `som [1; 2; 3]` evalueert tot `6` en `som [7; 3; 11]` evalueert tot `21`.
 
