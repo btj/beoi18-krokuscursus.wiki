@@ -17,3 +17,15 @@ OCaml ondersteunt verschillende soorten *waarden*.
 **Opdracht**:
 - Tik `"Hello, " ^ "world!"` in.
 - OCaml antwoordt met `- : string = "Hello, world!"`. De opgegeven uitdrukking is van het type `string` (het type van de stukken tekst) en evalueert tot de waarde `"Hello, world!"`. Het *bewerkingsteken* `^` dient om stukken tekst aan elkaar te plakken (*string concatenation* in het Engels).
+
+**Opdracht**:
+- Tik `1 / 2` in.
+- OCaml antwoordt met `- : int = 0`. Het bewerkingsteken `/` staat voor *gehele deling*.
+
+**Opdracht**:
+- Tik `1.0 /. 2.0` in.
+- OCaml antwoordt met `- : float = 0.5`. De opgegeven uitdrukking is van het type `float` (het type van de vlottende-kommagetallen, *floating-point numbers* in het Engels). Het bewerkingsteken `/.` staat voor reële deling.
+
+**Opdracht**:
+- Tik `1 /. 2` in.
+- OCaml onderlijnt de uitdrukking `1` in het rood en zegt erover *Error: This expression has type `int` but an expression was expected of type `float`*. OCaml is heel streng qua het correct gebruik van types: de reële deling mag enkel gebruikt worden met kommagetallen, en de gehele deling enkel met gehele getallen.
