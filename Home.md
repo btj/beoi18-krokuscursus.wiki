@@ -228,3 +228,18 @@ lengte ["a"; "b"; "c"]
 
 **Oefening**:
 - Definieer een functie `sorteer` zodanig dat `sorteer [3; 1; 2]` evalueert tot `[1; 2; 3]`. Hint: gebruik de functie `voeg_in`.
+
+Tuples
+----
+
+**Opdracht**:
+- Tik `("Jan", 14)` in.
+- OCaml antwoordt met `- : string * int = ("Jan", 14)`. Dit is een *tuple* (een geordend n-tal) bestaande uit een stuk tekst en een geheel getal.
+- Tik `let (naam, leeftijd) = ("Jan", 14)` in.
+- OCaml antwoordt met `naam : string = "Jan"` en `leeftijd : int = 14`.
+
+**Oefening**:
+- Definieer een functie `splits` zodanig dat `splits [1;2;3;4;5]` evalueert tot `([1;3;5], [2;4])`, en `splits [2;3;4;5;6]` evalueert tot `([2;4;6], [3;5])`.
+
+**Oefening**:
+- Definieer een functie `merge_sort` die een gegeven lijst sorteert door ze eerst te splitsen in twee ongeveer even grote deel-lijsten, door middel van de functie `splits`, en dan beide deel-lijsten te sorteren.
