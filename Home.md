@@ -243,3 +243,25 @@ Tuples
 
 **Oefening**:
 - Definieer een functie `merge_sort` die een gegeven lijst sorteert door ze eerst te splitsen in twee ongeveer even grote deel-lijsten, door middel van de functie `splits`, en dan beide deel-lijsten te sorteren.
+
+Associatielijsten
+----
+
+**Oefening**:
+- Definieer een functie `zoek_op`, zodanig dat `zoek_op "Jan" [("Piet", 14), ("Jan", 16)]` evalueert tot `16`.
+
+**Oefening**:
+- Definieer een functie `verwijder_associatie`, zodanig dat `verwijder_associatie "Jan" [("Piet", 14), ("Jan", 16)]` evalueert tot `[("Piet", 14)]`.
+
+Arrays
+----
+
+**Opdracht**:
+- Tik `[| 1; 2; 3; 4 |]` in.
+- OCaml antwoordt met `- : int array = [| 1; 2; 3; 4 |]`.
+- Tik `let xs = [| 1; 2; 3; 4 |]` in.
+- Tik dan `xs.(0)` in.
+- OCaml antwoordt met `- : int = 1`. Arrays zijn zoals lijsten, behalve dat sommige operaties een andere performantie hebben. Het ophalen van het N-de element gebeurt bij arrays in constante tijd, terwijl de tijd die hiervoor nodig is bij lijsten lineair is in het aantal elementen van de lijst.
+
+**Oefening**:
+- Definieer de functie `positie_van`, die, gegeven een getal en een gesorteerde array, de positie van dit getal in de array teruggeeft, ofwel de positie waar dit getal ingevoegd mag worden zodat de array gesorteerd blijft. Bijvoorbeeld: `positie_van 4 [| 3; 4; 5 |]` evalueert tot `1`, en `positie_van [| 2; 4; 6 |] 5` evalueert tot `2`. Definieer de functie zó dat ze slechts een aantal opzoekingen doet van elementen in de array dat logaritmisch is in de lengte van de array. Dus: in een array van lengte 32 mag je slechts 5 opzoekingen doen.
