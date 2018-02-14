@@ -40,6 +40,22 @@ OCaml ondersteunt verschillende soorten *waarden*.
 
 Andere opdrachten zijn: aftrekking `-` en vermenigvuldiging `*` van gehele getallen, optelling `+.`, aftrekking `-.`, en vermenigvuldiging `*.` van kommagetallen, en de logische OF-operatie `||` op Booleaanse waarden.
 
+Variabelen
+----
+
+**Opdracht**:
+- Tik `let x = 3` in.
+- Tik dan `x + 5` in.
+- OCaml antwoordt met `- : int = 8`. De opdracht `let x = 3` *bindt* de waarde 3 aan de *variabele* `x`.
+
+Functies
+----
+
+**Opdracht**:
+- Tik `let f x = x + 1` in.
+- Tik dan `f 3` in.
+- OCaml antwoordt met `- : int = 4`. De opdracht `let f x = x + 1` definieert de *functie* `f` met *parameter* `x` en *lichaam* `x + 1`. De uitdrukking `f 3` staat voor de *toepassing* van de functie `f` op het *argument* `3`. De waarde van zo'n functietoepassing is de waarde van het lichaam van de functie, waarbij de parameter gebonden wordt aan het opgegeven argument. Dus, de waarde van `f 3` is de waarde van `x + 1` waarbij `x` gebonden wordt aan `3`.
+
 Samengestelde waarden
 ----
 
