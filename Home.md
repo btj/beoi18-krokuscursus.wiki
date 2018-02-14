@@ -63,6 +63,16 @@ Functies
 - Definieer een functie `positief` zodanig dat `positief 1` en `positief 10` evalueren tot `true` en `positief 0` en `positief (-7)` tot `false`.
 
 **Opdracht**:
+- Tik `let dubbel x = x + x` in.
+- Tik dan `dubbel 5` in.
+- OCaml antwoordt met `- : int = 10`.
+
+**Opdracht**:
+- Tik `let viervoud y = 4 * y` in.
+- Tik dan `viervoud 7` in.
+- OCaml antwoordt met `- : int = 28`.
+
+**Opdracht**:
 - Tik `let f x y = x + y` in.
 - Tik dan `f 10 30` in.
 - OCaml antwoordt met `- : int = 40`. Functies kunnen meerdere parameters hebben. Je scheidt ze gewoon met een spatie.
