@@ -69,6 +69,9 @@ Functies
 - Tik dan `f 100 (f 10 30)` in.
 - OCaml antwoordt met `- : int = 140`. Je moet haakjes gebruiken als je een complexe uitdrukking wilt gebruiken als argument voor een functie-oproep.
 
+**Oefening**:
+- Definieer een functie `tussen` zodanig dat `tussen x y z` evalueert tot `true` als en slechts als `y` tussen `x` en `z` ligt.
+
 Samengestelde waarden
 ----
 
