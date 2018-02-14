@@ -116,3 +116,18 @@ Samengestelde waarden
 
 **Oefening**:
 - Definieer een functie `som` zodanig dat `som [1; 2; 3]` evalueert tot `6` en `som [7; 3; 11]` evalueert tot `21`.
+
+**Oefening**:
+- Definieer een functie `filter_pos` zodanig dat `filter_pos [10; -3; 5]` evalueert tot `[10; 5]` en `filter_pos [-7; 0; 8]` evalueert tot `[8]`.
+
+**Oefening**:
+- Definieer een functie `negatie` zodanig dat `negatie [10; -20]` evalueert tot `[-10; 20]`.
+
+**Oefening**:
+- Definieer een functie `aan_elkaar` zodanig dat `aan_elkaar [1; 2] [3; 4]` evalueert tot `[1; 2; 3; 4]`.
+
+**Oefening**:
+- Definieer een functie `alles_aan_elkaar` zodanig dat `alles_aan_elkaar [[10; 20]; [30; 40]; [50]]` evalueert tot `[10; 20; 30; 40; 50]`.
+
+**Oefening**:
+- Definieer een functie `sorteer` zodanig dat `sorteer [3; 1; 2]` evalueert tot `[1; 2; 3]`.
