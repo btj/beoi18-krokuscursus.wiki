@@ -28,5 +28,5 @@ Uitvoer en invoer
 - Tik `Random.int 10` in.
 - OCaml antwoordt met een willekeurig niet-negatief getal kleiner dan 10.
 
-**Opdracht**:
+**Oefening**:
 - Definieer een functie `getal_raden` dat een willekeurig getal kleiner dan 100 kiest, en dan de gebruiker vraagt om dit te raden. De functie laat de gebruiker dan weten of het geraden getal te klein, te groot, of juist is. Als het niet juist is, vraagt het de gebruiker opnieuw om een getal te raden, enzovoort.
