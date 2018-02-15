@@ -28,6 +28,14 @@ Uitvoer en invoer
 **Oefening**:
 - Definieer een functie `gesprek` die, gegeven de waarde `()`, eerst afdrukt `Wat is uw naam?`, dan een stuk tekst vraagt aan de gebruiker, en dan afdrukt `Hallo, X!` waarbij X het stuk tekst is dat de gebruiker ingaf.
 
+Merk op: in de Ocsigen-omgeving werkt de combinatie van `print_endline` en `read_line` niet goed. In deze omgeving gebruik je beter de volgende functie:
+
+```
+let alert text =
+  let alert_function = Js.Unsafe.eval_string "alert" in
+  ignore (Js.Unsafe.fun_call alert_function [| Js.Unsafe.inject (Js.string text) |])
+```
+
 **Opdracht**:
 - Tik `Random.int 10` in.
 - OCaml antwoordt met een willekeurig niet-negatief getal kleiner dan 10.
