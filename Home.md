@@ -141,6 +141,12 @@ macht 2 3
 **Oefening**:
 - Definieer de functie `sterren` zodanig dat `sterren 3` evalueert tot `"***"` en `sterren 5` evalueert tot `"*****"`.
 
+**Oefening**:
+- Definieer de functie `maal` die, gegeven twee niet-negatieve gehele getallen, het product van deze getallen berekent. Je mag hierbij enkel de volgende bewerkingstekens gebruiken: `=`, `+`, en `-` (dus NIET `*`!).
+
+**Oefening**:
+- Definieer de functie `ggd` die, gegeven twee positieve gehele getallen, de grootste gemene deler van deze twee getallen berekent. Gebruik hiervoor het algoritme van Euclides.
+
 Samengestelde waarden
 ----
 
