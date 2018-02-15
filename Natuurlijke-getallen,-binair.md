@@ -25,13 +25,15 @@ We kunnen natuurlijke getallen voorstellen als lijsten van Booleaanse waarden.
     ```
     binair 0 = []
     binair 1 = [true]
-    binair 2 = [true; false]
+    binair 2 = [false; true]
     binair 3 = [true; true]
-    binair 4 = [true; false; false]
+    binair 4 = [false; false; true]
     binair 5 = [true; false; true]
-    binair 6 = [true; true; false]
+    binair 6 = [false; true; true]
     binair 7 = [true; true; true]
     ```
+
+Merk op dat de volgorde van de elementen in de lijst de tegenovergestelde is van hoe je het getal in binaire notatie op papier zou neerschrijven.
 
 **Oefening**:
 - Schrijf een functie `nat_van_binair` die het natuurlijke getal voorgesteld door een gegeven lijst van bits (Booleaanse waarden) berekent.
