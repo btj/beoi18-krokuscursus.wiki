@@ -271,6 +271,22 @@ Associatielijsten
 **Oefening**:
 - Definieer een functie `verwijder_associatie`, zodanig dat `verwijder_associatie "Jan" [("Piet", 14); ("Jan", 16)]` evalueert tot `[("Piet", 14)]`.
 
+Matchen op meerdere waardes tegelijk
+----
+
+**Opdracht**:
+- Tik de volgende functie in:
+
+    ```
+    let rec zip xs ys =
+      match xs, ys with
+        [], [] -> []
+      | xsKop::xsStaart, ysKop::ysStaart -> (xsKop, ysKop)::zip xsStaart ysStaart
+    ```
+
+- Tik dan `zip [1;2;3] ["Jan"; "Piet"; "Joris"]` in.
+- OCaml antwoordt met `[(1, "Jan"); (2, "Piet"); (3, "Joris")]`.
+
 Arrays
 ----
 
