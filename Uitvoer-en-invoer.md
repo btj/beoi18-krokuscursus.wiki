@@ -21,6 +21,10 @@ Uitvoer en invoer
 - Tik `read_line ()` in.
 - OCaml vraagt dan een stuk tekst aan de gebruiker en geeft dat stuk tekst dan terug als resultaat van de functie-oproep.
 
+**Opdracht**:
+- Tik `int_of_string "77"` in.
+- OCaml antwoordt met `- : int = 77`. Deze functie zet een stuk tekst dat een geheel getal voorstelt om in dat getal.
+
 **Oefening**:
 - Definieer een functie `gesprek` die, gegeven de waarde `()`, eerst afdrukt `Wat is uw naam?`, dan een stuk tekst vraagt aan de gebruiker, en dan afdrukt `Hallo, X!` waarbij X het stuk tekst is dat de gebruiker ingaf.
 
