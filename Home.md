@@ -14,4 +14,5 @@ Hoofdstukken
 - [[Lijsten]]
 - [[Tuples en associatielijsten]]
 - [[Natuurlijke getallen, binair]]
+- [[Uitvoer en invoer]]
 - [[Arrays]]
