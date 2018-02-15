@@ -45,4 +45,7 @@ let alert text =
 - OCaml antwoordt met een paar met twee keer hetzelfde willekeurig gekozen getal.
 
 **Oefening**:
-- Definieer een functie `getal_raden` dat een willekeurig getal kleiner dan 100 kiest, en dan de gebruiker vraagt om dit te raden. De functie laat de gebruiker dan weten of het geraden getal te klein, te groot, of juist is. Als het niet juist is, vraagt het de gebruiker opnieuw om een getal te raden, enzovoort.
+- Definieer een functie `raad_gegeven_getal` die, gegeven een getal, de gebruiker vraagt om dit te raden. De functie laat de gebruiker dan weten of het door de gebruiker ingegeven getal te klein, te groot, of juist is. Als het niet juist is, vraagt het de gebruiker een nieuwe poging te doen, todat de gebruiker het getal raadt.
+
+**Oefening**:
+- Definieer een functie `getal_raden` die een willekeurig getal kleiner dan 100 kiest, en dan de gebruiker vraagt om dit te raden, met behulp van de functie `raad_gegeven_getal`.
