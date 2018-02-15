@@ -32,8 +32,17 @@ Merk op: in de Ocsigen-omgeving werkt de combinatie van `print_endline` en `read
 
 ```
 let alert text =
-  let alert_function = Js.Unsafe.eval_string "alert" in
+  let alert_function = Js.Unsafe.eval_string "window.alert" in
   ignore (Js.Unsafe.fun_call alert_function [| Js.Unsafe.inject (Js.string text) |])
+```
+
+Bovendien is in de Ocsigen-omgeving de volgende functie `prompt` iets handiger dan `read_line`:
+
+```
+let prompt vraag =
+  let prompt_function = Js.Unsafe.eval_string "window.prompt" in
+  let resultaat = Js.Unsafe.fun_call prompt_function [| Js.Unsafe.inject (Js.string vraag) |] in
+  Js.to_string resultaat
 ```
 
 **Opdracht**:
