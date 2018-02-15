@@ -25,4 +25,7 @@ Tekeningen maken
 **Oefening**:
 - Definieer een functie `teken_sector N x y breedte hoogte` die een *sector* van *diepte* N tekent met linkeronderhoek op positie (x, y) en met de opgegeven breedte en hoogte. Een sector van diepte 0 is niets. Een sector van diepte N + 1 is een vierkant met in elk van de kwadranten een sector van diepte N.
 
+**Oefening**:
+- (Vereist kennis van driehoeksmeetkunde.) Definieer een functie `ster N` die een ster met N punten tekent.
+
 Merk op: de lijst van alle beschikbare tekenfuncties vind je [hier](https://caml.inria.fr/pub/docs/manual-ocaml/libref/Graphics.html).
