@@ -18,3 +18,5 @@ Tekeningen maken
 
 **Oefening**:
 - Definieer een functie `teken_vierkanten` die, gegeven een getal N, N vierkanten tekent, met grootte 10, 20, ..., 10*N.
+
+Merk op: de lijst van alle beschikbare tekenfuncties vind je [hier](https://caml.inria.fr/pub/docs/manual-ocaml/libref/Graphics.html).
