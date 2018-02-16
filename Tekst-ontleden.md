@@ -29,4 +29,4 @@ let string_of_chars cs =
 ```
 
 **Oefening**:
-- Definieer de functie `woorden_van` die, gegeven een stuk tekst, een lijst berekent met alle woorden van deze tekst. Woorden worden gescheiden door spaties. Bijvoorbeeld: `woorden_van "Hallo wereld"` evalueert tot `["Hallo"; "wereld"]`.
+- Definieer de functie `zonder_spaties_vooraan` die het gegeven stuk tekst teruggeeft, maar dan zonder de spaties vooraan. Bijvoorbeeld: `zonder_spaties_vooraan "  Hallo"` evalueert tot `"Hallo"` en `zonder_spaties_vooraan "Daag"` evalueert tot `"Daag"`.
