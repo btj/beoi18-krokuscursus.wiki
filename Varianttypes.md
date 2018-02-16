@@ -59,7 +59,7 @@ let plus_punt_serveerder score =
   | Regulier (Veertig, Veertig) -> Voordeel Serveerder
   | Regulier (Veertig, scoreOntvanger) -> Gewonnen Serveerder
   | Voordeel Serveerder -> Gewonnen Serveerder
-  | Voordeel Ontvanger -> Regulier Veertig Veertig
+  | Voordeel Ontvanger -> Regulier (Veertig, Veertig)
 ```
 
 Merk op dat de functie `plus_punt_serveerder` het geval dat er al een speler gewonnen heeft, afhandelt. In dat geval gooit de functie een `MatchFailure`.
@@ -100,4 +100,6 @@ Dit type laat toe eenvoudige uitdrukkingen voor te stellen:
 | 42               | GetalUitdrukking 42
 | 42 + 3           | SomUitdrukking (GetalUitdrukking 42, GetalUitdrukking 3)
 | 42 - 3           | VerschilUitdrukking (GetalUitdrukking 42, GetalUitdrukking 3)
+| 42 - 4 * 5       | VerschilUitdrukking (GetalUitdrukking 42, ProductUitdrukking (GetalUitdrukking 4, GetalUitdrukking 5))
+| (42 - 4) * 5     | ProductUitdrukking (VerschilUitdrukking (GetalUitdrukking 42, GetalUitdrukking 4), GetalUitdrukking 5)
 ```
