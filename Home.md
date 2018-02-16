@@ -15,4 +15,7 @@ Hoofdstukken
 - [[Tuples en associatielijsten]]
 - [[Natuurlijke getallen, binair]]
 - [[Uitvoer en invoer]]
+- [[Tekeningen maken]]
 - [[Arrays]]
+- [[Varianttypes]]
+- [[Tekst ontleden]]
