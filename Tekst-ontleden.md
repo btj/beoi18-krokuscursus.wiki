@@ -90,3 +90,9 @@ Jan(Anton(Achilles(Henri,),Maria(,)),Lea(Charles(,),Elisabeth(,)))
 
 **Oefening**:
 - Definieer een functie `afstamming_van`, die gegeven een beknopte tekstvoorstelling van een afstamming, de afstamming berekent. Hint: definieer een hulpfunctie `splits_afstamming_van`, die gegeven een lijst van tekens, een paar teruggeeft met een beknopte tekstvoorstelling van een afstamming en de overblijvende tekens. Gebruik hierbij `splits_eerste_woord_van`.
+
+Tekstvoorstellingen van uitdrukkingen
+----
+
+**Oefening**:
+- Definieer een functie `splits_uitdrukking_van`, die gegeven een lijst van *tokens* (zie hierboven) die begint met een voorstelling van een uitdrukking waarbij elke complexe deel-uitdrukking (dus elke deel-uitdrukking die geen getal-uitdrukking is) tussen haakjes staat, een paar teruggeeft met die uitdrukking en de lijst van de overblijvende tokens. Bijvoorbeeld: `splits_uitdrukking_van ["("; "42"; "+"; "3"; ")"; "+"; "5"]` evalueert tot `(SomUitdrukking (GetalUitdrukking 42, GetalUitdrukking 3), ["+"; "5"])`. (Merk op dat we (42 + 3) + 5 voor deze oefening niet als een uitdrukking beschouwen omdat de buitenste optelling niet tussen haakjes staat.)
