@@ -45,3 +45,34 @@ Tekstvoorstellingen van uitdrukkingen ontleden
 
 **Oefening**:
 - Definieer de functie `tokens_van` die, gegeven een tekstvoorstelling van een uitdrukking, de lijst van de *tokens* van deze tekstvoorstelling berekent. Bijvoorbeeld: `tokens_van "(42 + 3) * 2"` evalueert tot `["("; "42"; "+"; "3"; ")"; "*"; "2"]`.
+
+Stambomen
+-----
+
+We kunnen onze afstamming als volgt noteren:
+
+```
+type afstamming =
+  Ongekend
+| Gekend of string * afstamming * afstamming
+```
+
+Stel: Jan kent zijn ouders, Anton en Lea. Hij kent ook de ouders van zijn vader: Achilles en Maria, en die van zijn moeder: Charles en Elisabeth. Hij kent ook de vader Henri van Achilles, maar geen andere overgrootouders. Dan kan Jan zijn afstamming als volgt noteren:
+```
+Gekend ("Jan",
+  Gekend("Anton",
+    Gekend ("Achilles",
+      Gekend ("Henri", Ongekend, Ongekend),
+      Ongekend),
+    Gekend ("Maria", Ongekend, Ongekend)),
+  Gekend ("Lea",
+    Gekend ("Charles", Ongekend, Ongekend),
+    Gekend ("Elisabeth", Ongekend, Ongekend)))
+```
+Een beknoptere notatie hiervoor is als volgt:
+```
+Jan(Anton(Achilles(Henri,),Maria(,)),Lea(Charles(,),Elisabeth(,)))
+```
+
+**Oefening**:
+- Definieer een functie `afstamming_van`, die gegeven een beknopte tekstvoorstelling van een afstamming, de afstamming berekent. Hint: definieer een hulpfunctie `splits_afstamming_van`, die gegeven een lijst van tekens, een paar teruggeeft met een beknopte tekstvoorstelling van een afstamming en de overblijvende tekens. Gebruik hierbij `splits_eerste_woord_van`.
