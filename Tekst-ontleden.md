@@ -35,10 +35,13 @@ Tekstvoorstellingen van uitdrukkingen ontleden
 ----
 
 **Oefening**:
-- Definieer de functie `eerste_woord_van` die, gegeven een stuk tekst, het eerste woord van deze tekst teruggeeft. Woorden worden gescheiden door spaties. Bijvoorbeeld: `eerste_woord_van "Hallo wereld"
+- Definieer de functie `eerste_woord_van` die, gegeven een lijst van tekens, een lijst met de tekens van het eerste woord van deze tekst teruggeeft. Woorden worden gescheiden door spaties. Bijvoorbeeld: `eerste_woord_van ['I'; 'k'; ' '; 'b'; 'e'; 'n']` evalueert tot `['I'; 'k']`.
 
 **Oefening**:
-- Definieer de functie `woorden_van` die, gegeven een stuk tekst, een lijst berekent met alle woorden van deze tekst. Woorden worden gescheiden door spaties. Bijvoorbeeld: `woorden_van "Hallo wereld"` evalueert tot `["Hallo"; "wereld"]`.
+- Definieer de functie `splits_eerste_woord_van` die, gegeven een lijst van tekens, een paar teruggeeft met daarin de lijst met de tekens van het eerste woord van deze tekst en de lijst met de tekens van de rest van de tekst. Woorden worden gescheiden door spaties. Bijvoorbeeld: `splits_eerste_woord_van ['I'; 'k'; ' '; 'b'; 'e'; 'n']` evalueert tot `(['I'; 'k'], [' '; 'b'; 'e'; 'n'])`.
+
+**Oefening**:
+- Definieer de functie `woorden_van` die, gegeven een lijst van tekens, een lijst berekent met alle woorden van deze tekst. Woorden worden gescheiden door spaties. Bijvoorbeeld: `woorden_van ['I'; 'k'; ' '; 'b'; 'e'; 'n']` evalueert tot `["Ik"; "ben"]`.
 
 **Oefening**:
 - Definieer de functie `tokens_van` die, gegeven een tekstvoorstelling van een uitdrukking, de lijst van de *tokens* van deze tekstvoorstelling berekent. Bijvoorbeeld: `tokens_van "(42 + 3) * 2"` evalueert tot `["("; "42"; "+"; "3"; ")"; "*"; "2"]`.
