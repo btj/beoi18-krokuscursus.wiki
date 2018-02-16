@@ -99,3 +99,10 @@ let uitdrukking_van tekst =
 
 **Oefening**:
 - Kijk na dat de functie `uitdrukking_van` correct werkt door hem uit te proberen op een aantal stukken tekst die uitdrukkingen voorstellen.
+
+Variabelen
+----
+
+**Oefening**:
+- Breid de definitie van het type `uitdrukking` uit met een constructor voor variabele-uitdrukkingen. Die constructor neemt als argument de naam (een stuk tekst) van een variabele. Breid ook de definitie van `waarde_van` uit zodat de functie werkt voor uitdrukkingen die variabelen vernoemen. De functie `waarde_van` zal als extra argument een associatielijst (zie [[Associatielijsten]]) moeten nemen die de variabelen associeert met hun waarde. Gebruik de functie `zoek_op` (zie [[Associatielijsten]]) om de waarde van een variabele op te zoeken in de associatielijst.
+
