@@ -1,0 +1,22 @@
+Tekst ontleden
+=====
+
+Een waarde van type `string` is gelijkaardig aan een array: je kan er de lengte van opvragen met `String.length` en je kan het teken op positie N van een tekst `s` opvragen met `s.[N]`.
+
+**Oefening**:
+- Definieer de functie `tekens_van` die, gegeven een stuk tekst, de lijst van de tekens van deze tekst berekent. Bijvoorbeeld: `tekens_van "Hallo"` evalueert tot `['H'; 'a'; 'l'; 'l'; 'o']`. Je hebt hiervoor een hulpfunctie `tekens_van_vanaf` nodig, die de lijst van de tekens van een gegeven tekst vanaf een gegeven positie berekent.
+
+De `match`-uitdrukking kan toegepast worden op tekens. De volgende functie berekent bijvoorbeeld of een gegeven letter een hoofdletter is:
+```
+let is_hoofdletter letter =
+  match letter with
+    'A'..'Z' -> true
+  | _ -> false
+```
+Het patroon `_` matcht eender welke waarde. Een `match`-uitdrukking mag meerdere clausules hebben die eenzelfde waarde matchen. De eerste clausule waarvan het patroon de gegeven waarde matcht, bepaalt de waarde van de `match`-uitdrukking.
+
+**Oefening**:
+- Definieer de functie `allemaal_hoofdletters` die, gegeven een stuk tekst, `true` teruggeeft als en slechts als de tekst volledig uit hoofdletters bestaat.
+
+**Oefening**:
+- Definieer de functie `woorden_van` die, gegeven een stuk tekst, een lijst berekent met alle woorden van deze tekst. Woorden worden gescheiden door spaties. Bijvoorbeeld: `woorden_van "Hallo wereld"` evalueert tot `["Hallo"; "wereld"]
