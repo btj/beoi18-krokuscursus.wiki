@@ -27,3 +27,25 @@ Lwt.cancel animatie
 
 **Oefening**:
 - Laat een pulserende schijf zien, die om de seconde van kleur verandert, en waarbij er voor de kleur door een gegeven array van kleuren geroteerd wordt.
+
+Muis- en toetsenbordgebeurtenissen afhandelen
+----
+
+**Opdracht**:
+- Tik het volgende in:
+    ```
+    loop [Key_pressed]
+      (function {mouse_x=x;mouse_y=y;key} ->
+        moveto x y; draw_char key)
+    ```
+- Plaats de muis dan over het canvas.
+- Tik dan eender welke lettertoets in.
+- De letter verschijnt in het canvas.
+
+**Opdracht**:
+- Tik het volgende in:
+    ```
+    loop [Mouse_motion] (function {mouse_x=x;mouse_y=y} -> fill_circle x y 5)
+    ```
+- Beweeg de muis dan over het canvas.
+- Er verschijnt een cirkel op alle plaatsen waar de muis langskomt.
