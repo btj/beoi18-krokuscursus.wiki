@@ -49,3 +49,26 @@ Muis- en toetsenbordgebeurtenissen afhandelen
     ```
 - Beweeg de muis dan over het canvas.
 - Er verschijnt een cirkel op alle plaatsen waar de muis langskomt.
+
+Combinatie animatie en invoer
+----
+
+Laat de stip de muis volgen:
+
+```
+let doel = ref (0, 0);;
+let snelheid = ref 4.0;;
+let rec naar_doel x y =
+  let slaaptijd_in_seconden = 0.1 in
+  Lwt.bind (Lwt_js.sleep slaaptijd_in_seconden) (fun () ->
+    clear_graph ();
+    fill_circle (int_of_float x) (int_of_float y) 5;
+    let (doelx, doely) = !doel in
+    let (relx, rely) = (float doelx -. x, float doely -. y) in
+    let s = !snelheid in
+    let afstand = sqrt (relx *. relx +. rely *. rely) in
+    naar_doel (x +. relx /. afstand *. s) (y +. rely /. afstand *. s)
+  );;
+let animatie = naar_doel 100.0 100.0;;
+loop [Mouse_motion] (function {mouse_x=x;mouse_y=y} -> doel := (x, y));;
+```
