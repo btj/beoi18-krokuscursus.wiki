@@ -51,8 +51,8 @@ Hierbij stelt `Regulier Vijftien Dertig` bijvoorbeeld voor dat de serveerder vij
 De volgende functie berekent, gegeven een stand, de nieuwe stand nadat de serveerder een rally wint:
 
 ```
-let plus_punt_serveerder score =
-  match score with
+let plus_punt_serveerder stand =
+  match stand with
     Regulier (Nul, scoreOntvanger) -> Regulier (Vijftien, scoreOntvanger)
   | Regulier (Vijftien, scoreOntvanger) -> Regulier (Dertig, scoreOntvanger)
   | Regulier (Dertig, scoreOntvanger) -> Regulier (Veertig, scoreOntvanger)
@@ -61,6 +61,8 @@ let plus_punt_serveerder score =
   | Voordeel Serveerder -> Gewonnen Serveerder
   | Voordeel Ontvanger -> Regulier (Veertig, Veertig)
 ```
+
+Bijvoorbeeld: `plus_punt_serveerder (Regulier (Nul, Nul))` evalueert tot `Regulier (Vijftien, Nul)`.
 
 Merk op dat de functie `plus_punt_serveerder` het geval dat er al een speler gewonnen heeft, afhandelt. In dat geval gooit de functie een `MatchFailure`.
 
