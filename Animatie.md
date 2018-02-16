@@ -9,3 +9,12 @@ let rec teken_bol x y =
 ```
 
 Roep nu op: `teken_bol 0 0` en houd het canvas (het vakje rechts) in het oog.
+
+**Oefening**:
+- Laat een pulserende (groter en kleiner wordende) schijf zien. Minimale grootte: 10. Maximale grootte: 100. Wordt gedurende een seconde groter, dan gedurende een seconde kleiner, enz.
+
+**Oefening**:
+- Laat een pulserende schijf zien, die bovendien om de seconde van kleur verandert: eerst groen, dan rood, dan weer groen.
+
+**Oefening**:
+- Laat een pulserende schijf zien, die om de seconde van kleur verandert, en waarbij er voor de kleur door een gegeven array van kleuren geroteerd wordt.
