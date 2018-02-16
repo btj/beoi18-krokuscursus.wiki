@@ -102,6 +102,7 @@ Dit type laat toe eenvoudige uitdrukkingen voor te stellen:
 | 42               | GetalUitdrukking 42
 | 42 + 3           | SomUitdrukking (GetalUitdrukking 42, GetalUitdrukking 3)
 | 42 - 3           | VerschilUitdrukking (GetalUitdrukking 42, GetalUitdrukking 3)
+| 42 - 3 - 7       | VerschilUitdrukking (VerschilUitdrukking (GetalUitdrukking 42, GetalUitdrukking 3), GetalUitdrukking 7)
 | 42 - 4 * 5       | VerschilUitdrukking (GetalUitdrukking 42, ProductUitdrukking (GetalUitdrukking 4, GetalUitdrukking 5))
 | (42 - 4) * 5     | ProductUitdrukking (VerschilUitdrukking (GetalUitdrukking 42, GetalUitdrukking 4), GetalUitdrukking 5)
 | 12 / 3 / 2       | QuotientUitdrukking (QuotientUitdrukking (GetalUitdrukking 12, GetalUitdrukking 3), GetalUitdrukking 2)
