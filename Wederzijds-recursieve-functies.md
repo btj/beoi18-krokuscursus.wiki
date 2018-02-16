@@ -12,7 +12,7 @@ and is_oneven n =
   if n = 0 then false else is_even (n - 1)
 ```
 
-Lijsten van lijsten van lijsten van ... van lijsten van getallen
+Lijsten van lijsten van lijsten van ... van lijsten van tekens
 ----
 
 We kunnen een type van willekeurig diep genestelde lijsten van tekens (eigenlijk dus een type van *bomen* van tekens met vertakkingen (*knopen*) met willekeurig veel takken) definiëren als volgt:
