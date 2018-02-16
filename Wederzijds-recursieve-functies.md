@@ -81,3 +81,5 @@ let uitdrukking_van tekst =
   uitdr
 ```
 
+**Oefening**:
+- Kijk na dat de functie `uitdrukking_van` correct werkt door hem uit te proberen op een aantal stukken tekst die uitdrukkingen voorstellen.
