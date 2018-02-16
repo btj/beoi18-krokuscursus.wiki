@@ -102,4 +102,18 @@ Dit type laat toe eenvoudige uitdrukkingen voor te stellen:
 | 42 - 3           | VerschilUitdrukking (GetalUitdrukking 42, GetalUitdrukking 3)
 | 42 - 4 * 5       | VerschilUitdrukking (GetalUitdrukking 42, ProductUitdrukking (GetalUitdrukking 4, GetalUitdrukking 5))
 | (42 - 4) * 5     | ProductUitdrukking (VerschilUitdrukking (GetalUitdrukking 42, GetalUitdrukking 4), GetalUitdrukking 5)
+| 12 / 3 / 2       | QuotientUitdrukking (QuotientUitdrukking (GetalUitdrukking 12, GetalUitdrukking 3), GetalUitdrukking 2)
 ```
+
+De twee deel-uitdrukkingen van een som-, verschil-, product-, of quotiënt-uitdrukking noemen we de linker- en rechter-*operand* van de uitdrukking.
+
+**Oefening**:
+- Definieer een functie `waarde_van` die, gegeven een uitdrukking, de uitdrukking uitrekent en de waarde ervan teruggeeft. Bijvoorbeeld: `waarde_van (SomUitdrukking (GetalUitdrukking 42, GetalUitdrukking 3))` evalueert tot `45`.
+
+**Oefening**:
+- Definieer een functie `tekst_van` die een tekstvoorstelling van een uitdrukking berekent. Gebruik voldoende haakjes, zodat de betekenis van de uitdrukking behouden blijft. Het is niet erg als je teveel haakjes gebruikt. Bijvoorbeeld: een mogelijke uitkomst van `tekst_van (SomUitdrukking (GetalUitdrukking 42, GetalUitdrukking 3))` is `(42 + 3)`.
+
+Laten we de getal-uitdrukkingen, de productuitdrukkingen, en de quotiëntuitdrukkingen samen de *multiplicatieve uitdrukkingen* noemen. Om de structuur van een gegeven uitdrukking correct als tekst weer te geven, moeten er haakjes staan rond de rechter-operand van een som- of verschil-uitdrukking of de linker-operand van een product- of quotiënt-uitdrukking indien die operand geen multiplicatieve uitdrukking is, en moeten er haakjes staan rond de rechteroperand van een product- of quotiënt-uitdrukking indien die operand geen getaluitdrukking is.
+
+**Oefening**:
+- Herdefinieer de functie `tekst_van` zodanig dat de uitkomst net zoveel haakjes bevat als nodig om de structuur van de gegeven uitdrukking te behouden. Het is hiervoor nuttig, hulpfuncties te definiëren.
