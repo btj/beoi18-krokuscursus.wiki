@@ -77,6 +77,8 @@ Argumenten van een constructor van een varianttype kunnen zelf ook weer van dat 
 ```
 type getallenlijst = LegeGetallenLijst | NietLegeGetallenLijst of int * getallenlijst
 
+let voorbeeld = NietLegeGetallenLijst (1, NietLegeGetallenLijst (2, NietLegeGetallenLijst (3, LegeGetallenLijst)))
+
 let rec getallenlijst_aan_elkaar getallen1 getallen2 =
   match getallen1 with
     LegeGetallenLijst -> getallen2
