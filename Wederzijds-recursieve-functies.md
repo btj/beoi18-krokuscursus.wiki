@@ -12,6 +12,22 @@ and is_oneven n =
   if n = 0 then false else is_even (n - 1)
 ```
 
+Lijsten van lijsten van lijsten van ... van lijsten van getallen
+----
+
+We kunnen een type van willekeurig diep genestelde lijsten van tekens (eigenlijk dus een type van *bomen* van tekens met vertakkingen (*knopen*) met willekeurig veel takken) definiëren als volgt:
+
+```
+type tekenboom =
+  Blad of char
+| Vertakking of tekenboom list
+```
+
+Een beknopte notatie hiervoor is `(ab(cde))`. Dit stelt de tekenboom `Vertakking [Blad 'a'; Blad 'b'; Vertakking [Blad 'c'; Blad 'd'; Blad 'e']]` voor.
+
+**Oefening**:
+- Definieer een functie `splits_tekenboom_van_tekens` die, gegeven een lijst van tekens die begint met een beknopte voorstelling van een tekenboom, een paar teruggeeft met de tekenboom en de lijst van de overblijvende tekens. Bijvoorbeeld: `splits_tekenboom_van_tekens ['('; 'a'; 'b'; ')'; 'c'; 'd']` evalueert tot `(Vertakking [Blad 'a'; Blad 'b'], ['c'; 'd'])`. Hint: definieer deze functie wederzijds recursief met een functie `splits_tekenbomen_van_tekens` die, gegeven een lijst van tekens die begint met een aantal beknopte voorstellingen van tekenbomen, gevolgd door een rechterhaakje, een paar teruggeeft met de lijst van deze tekenbomen en een lijst met de overblijvende tekens (zonder het rechterhaakje).
+
 Tekstvoorstellingen van uitdrukkingen ontleden
 ----
 
