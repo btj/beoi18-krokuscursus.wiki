@@ -1,6 +1,9 @@
 Tekst ontleden
 =====
 
+Basis
+----
+
 Een waarde van type `string` is gelijkaardig aan een array: je kan er de lengte van opvragen met `String.length` en je kan het teken op positie N van een tekst `s` opvragen met `s.[N]`.
 
 **Oefening**:
@@ -18,5 +21,12 @@ Het patroon `_` matcht eender welke waarde. Een `match`-uitdrukking mag meerdere
 **Oefening**:
 - Definieer de functie `allemaal_hoofdletters` die, gegeven een stuk tekst, `true` teruggeeft als en slechts als de tekst volledig uit hoofdletters bestaat.
 
+Een lijst van tekens omzetten naar een stuk tekst is nogal complex:
+```
+let string_of_chars cs =
+  let a = Array.of_list cs in
+  String.init (Array.length a) (fun i -> a.(i))
+```
+
 **Oefening**:
-- Definieer de functie `woorden_van` die, gegeven een stuk tekst, een lijst berekent met alle woorden van deze tekst. Woorden worden gescheiden door spaties. Bijvoorbeeld: `woorden_van "Hallo wereld"` evalueert tot `["Hallo"; "wereld"]
+- Definieer de functie `woorden_van` die, gegeven een stuk tekst, een lijst berekent met alle woorden van deze tekst. Woorden worden gescheiden door spaties. Bijvoorbeeld: `woorden_van "Hallo wereld"` evalueert tot `["Hallo"; "wereld"]`.
