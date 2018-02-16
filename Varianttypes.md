@@ -53,11 +53,11 @@ De volgende functie berekent, gegeven een stand, de nieuwe stand nadat de servee
 ```
 let plus_punt_serveerder score =
   match score with
-    Regulier Nul scoreOntvanger -> Regulier Vijftien scoreOntvanger
-  | Regulier Vijftien scoreOntvanger -> Regulier Dertig scoreOntvanger
-  | Regulier Dertig scoreOntvanger -> Regulier Veertig scoreOntvanger
-  | Regulier Veertig Veertig -> Voordeel Serveerder
-  | Regulier Veertig scoreOntvanger -> Gewonnen Serveerder
+    Regulier (Nul, scoreOntvanger) -> Regulier (Vijftien, scoreOntvanger)
+  | Regulier (Vijftien, scoreOntvanger) -> Regulier (Dertig, scoreOntvanger)
+  | Regulier (Dertig, scoreOntvanger) -> Regulier (Veertig, scoreOntvanger)
+  | Regulier (Veertig, Veertig) -> Voordeel Serveerder
+  | Regulier (Veertig, scoreOntvanger) -> Gewonnen Serveerder
   | Voordeel Serveerder -> Gewonnen Serveerder
   | Voordeel Ontvanger -> Regulier Veertig Veertig
 ```
@@ -66,3 +66,38 @@ Merk op dat de functie `plus_punt_serveerder` het geval dat er al een speler gew
 
 **Oefening**:
 - Definieer de functie `plus_punt_ontvanger`. Probeer hierbij de functie `plus_punt_serveerder` te hergebruiken, door functies `andere_speler` en `omgekeerde_stand` te definiëren.
+
+Recursieve varianttypes
+----
+
+Argumenten van een constructor van een varianttype kunnen zelf ook weer van dat varianttype zijn. We spreken dan van een *recursief varianttype*. Een gekend voorbeeld hiervan is het type van de lijsten. Het type van de lijsten van getallen zouden we zelf als volgt kunnen definiëren:
+
+```
+type getallenlijst = LegeGetallenLijst | NietLegeGetallenLijst of int * getallenlijst
+
+let rec getallenlijst_aan_elkaar getallen1 getallen2 =
+  match getallen1 with
+    LegeGetallenLijst -> getallen2
+  | NietLegeGetallenLijst (kop, staart) -> NietLegeGetallenLijst (kop, getallenlijst_aan_elkaar staart getallen2)
+```
+
+Uitdrukkingen
+----
+
+Ziehier een ander voorbeeld van een recursief varianttype:
+```
+type uitdrukking =
+  GetalUitdrukking of int
+| SomUitdrukking of uitdrukking * uitdrukking
+| VerschilUitdrukking of uitdrukking * uitdrukking
+| ProductUitdrukking of uitdrukking * uitdrukking
+| QuotientUitdrukking of uitdrukking * uitdrukking
+```
+Dit type laat toe eenvoudige uitdrukkingen voor te stellen:
+```
+| Uitdrukking      | Voorstelling als waarde van type 'uitdrukking'
++------------------+-----------------------------------------------
+| 42               | GetalUitdrukking 42
+| 42 + 3           | SomUitdrukking (GetalUitdrukking 42, GetalUitdrukking 3)
+| 42 - 3           | VerschilUitdrukking (GetalUitdrukking 42, GetalUitdrukking 3)
+```
