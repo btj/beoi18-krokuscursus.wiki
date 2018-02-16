@@ -10,6 +10,15 @@ let rec teken_bol x y =
 
 Roep nu op: `teken_bol 0 0` en houd het canvas (het vakje rechts) in het oog.
 
+Als je de animatie wilt kunnen stopzetten, moet je het resultaat van `teken_bol 0 0` aan een variabelen toekennen:
+```
+let animatie = teken_bol 0 0
+```
+Dan kan je op een later moment de animatie stoppen als volgt:
+```
+Lwt.cancel animatie
+```
+
 **Oefening**:
 - Laat een pulserende (groter en kleiner wordende) schijf zien. Minimale grootte: 10. Maximale grootte: 100. Wordt gedurende een seconde groter, dan gedurende een seconde kleiner, enz.
 
