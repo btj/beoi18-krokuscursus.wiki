@@ -46,6 +46,20 @@ Tekstvoorstellingen van uitdrukkingen ontleden
 **Oefening**:
 - Definieer de functie `tokens_van` die, gegeven een tekstvoorstelling van een uitdrukking, de lijst van de *tokens* van deze tekstvoorstelling berekent. Bijvoorbeeld: `tokens_van "(42 + 3) * 2"` evalueert tot `["("; "42"; "+"; "3"; ")"; "*"; "2"]`.
 
+Tekenbomen
+----
+
+We definiëren de notie van *bomen van tekens*, waarbij elk *blad* van de boom een teken bevat:
+```
+type tekenboom =
+  Blad of char
+| Vertakking of tekenboom * tekenboom
+```
+Een beknopte notatie voor tekenbomen is als volgt: `((ab)c)` stelt de tekenboom `Vertakking (Vertakking (Blad 'a', Blad 'b'), Blad 'c')` voor.
+
+**Oefening**:
+- Definieer de functie `splits_tekenboom_van_tekens` die, gegeven een lijst van tekens die begint met een beknopte notatie van een tekenboom, een paar teruggeeft met de tekenboom en een lijst met de overblijvende tekens. Bijvoorbeeld: `splits_tekenboom_van_tekens ['a'; 'b']` evalueert tot `(Blad 'a', ['b'])` en `splits_tekenboom_van_tekens ['('; 'a'; 'b'; ')'; 'c']` evalueert tot `(Vertakking (Blad 'a', Blad 'b'), ['c'])`.
+
 Stambomen
 -----
 
