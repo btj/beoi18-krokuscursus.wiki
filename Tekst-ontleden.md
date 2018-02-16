@@ -30,3 +30,15 @@ let string_of_chars cs =
 
 **Oefening**:
 - Definieer de functie `zonder_spaties_vooraan` die het gegeven stuk tekst teruggeeft, maar dan zonder de spaties vooraan. Bijvoorbeeld: `zonder_spaties_vooraan "  Hallo"` evalueert tot `"Hallo"` en `zonder_spaties_vooraan "Daag"` evalueert tot `"Daag"`.
+
+Tekstvoorstellingen van uitdrukkingen ontleden
+----
+
+**Oefening**:
+- Definieer de functie `eerste_woord_van` die, gegeven een stuk tekst, het eerste woord van deze tekst teruggeeft. Woorden worden gescheiden door spaties. Bijvoorbeeld: `eerste_woord_van "Hallo wereld"
+
+**Oefening**:
+- Definieer de functie `woorden_van` die, gegeven een stuk tekst, een lijst berekent met alle woorden van deze tekst. Woorden worden gescheiden door spaties. Bijvoorbeeld: `woorden_van "Hallo wereld"` evalueert tot `["Hallo"; "wereld"]`.
+
+**Oefening**:
+- Definieer de functie `tokens_van` die, gegeven een tekstvoorstelling van een uitdrukking, de lijst van de *tokens* van deze tekstvoorstelling berekent. Bijvoorbeeld: `tokens_van "(42 + 3) * 2"` evalueert tot `["("; "42"; "+"; "3"; ")"; "*"; "2"]`.
