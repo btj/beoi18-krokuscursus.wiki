@@ -19,3 +19,4 @@ Hoofdstukken
 - [[Arrays]]
 - [[Varianttypes]]
 - [[Tekst ontleden]]
+- [[Wederzijds recursieve functies]]
